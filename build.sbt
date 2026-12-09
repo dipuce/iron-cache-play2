@@ -11,6 +11,7 @@ val jacksonVer   = "2.23.0"
 val jacksonAnnotationsVer = "2.23"
 val logbackVer   = "1.6.8"
 val lz4Ver       = "1.15.0"
+val guavaVer     = "33.8.0-jre"
 
 // Patches Play 3.0.12's vulnerable pins for this build only; overrides never reach the POM.
 // jackson-module-scala rejects a databind of another minor version, so Jackson moves as one.
@@ -26,7 +27,8 @@ ThisBuild / dependencyOverrides ++= Seq(
   "com.fasterxml.jackson.module"     %% "jackson-module-scala"           % jacksonVer,
   "ch.qos.logback"                   %  "logback-classic"                % logbackVer,
   "ch.qos.logback"                   %  "logback-core"                   % logbackVer,
-  "at.yawk.lz4"                      %  "lz4-java"                       % lz4Ver
+  "at.yawk.lz4"                      %  "lz4-java"                       % lz4Ver,
+  "com.google.guava"                 %  "guava"                          % guavaVer
 )
 
 // play-test's browser-testing stack is unused here and carries most Dependabot alerts.
