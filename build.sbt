@@ -9,7 +9,7 @@ val scala3       = "3.3.9"
 val scalaTestVer = "3.2.20"
 val jacksonVer   = "2.23.1"
 val jacksonAnnotationsVer = "2.23"
-val logbackVer   = "1.6.8"
+val logbackVer   = "1.6.10"
 val lz4Ver       = "1.16.0"
 val guavaVer     = "33.8.0-jre"
 
